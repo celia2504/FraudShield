@@ -1,0 +1,6 @@
+data/raw/
+*.csv
+.env
+__pycache__/
+.idea/
+ml/models/

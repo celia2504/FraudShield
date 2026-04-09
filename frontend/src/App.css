@@ -1,0 +1,59 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Force glass inputs FraudShield even if some global CSS sets white inputs */
+.fs-input {
+  background: rgba(28, 75, 121, 0.15) !important;
+  color: #fff !important;
+}
+
+/* Autofill */
+.fs-input:-webkit-autofill,
+.fs-input:-webkit-autofill:hover,
+.fs-input:-webkit-autofill:focus,
+.fs-input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px rgba(28, 75, 121, 0.15) inset !important;
+  box-shadow: 0 0 0 1000px rgba(28, 75, 121, 0.15) inset !important;
+  -webkit-text-fill-color: #ffffff !important;
+  caret-color: #ffffff !important;
+}
